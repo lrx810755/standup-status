@@ -2,6 +2,7 @@
 
 import os
 
+# One line in standup format: shipped, working on, blocked by.
 # The entry line: 144 characters, limit 160.
 # Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
 LINE = "Shipped: 14 refactors nobody requested. Working on: apologizing to the test suite. Blocked by: the human who keeps saying 'just one more thing.'"
